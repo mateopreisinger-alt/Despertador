@@ -7,8 +7,15 @@ El usuario puede ingresar una hora y minutos desde el monitor serie. Cuando el r
 Para apagar la alarma, el usuario debe escribir `APAGAR` en el monitor serie. Una vez apagada, la alarma no vuelve a encenderse hasta reiniciar el Arduino.
 
 ==Diagrama de bloques
+<!DOCTYPE html>
+<html>
+<body>
+    <img src="imagenes/imagen5.png.jpg" alt="Descripción de la imagen" width="300">
+    <img src="imagenes/imagen6.png.jpg" alt="Descripción de la imagen" width="300">
+    <img src="imagenes/imagen7.png.jpg" alt="Descripción de la imagen" width="300">
+</body>
+</html>
 
-file:///C:/Users/mateo/Nueva%20carpeta/index1.html
 
 ==Circuito
 
