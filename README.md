@@ -10,17 +10,28 @@ Para apagar la alarma, el usuario debe escribir `APAGAR` en el monitor serie. Un
 <!DOCTYPE html>
 <html>
 <body>
+    <img src="imagenes/imagen4.png" alt="Descripción de la imagen" width="1000">
+</body>
+</html>
+
+
+
+==Circuito
+<!DOCTYPE html>
+<html>
+<body>
     <img src="imagenes/imagen5.png.jpg" alt="Descripción de la imagen" width="300">
     <img src="imagenes/imagen6.png.jpg" alt="Descripción de la imagen" width="300">
     <img src="imagenes/imagen7.png.jpg" alt="Descripción de la imagen" width="300">
 </body>
 </html>
 
-
-==Circuito
-
-file:///C:/Users/mateo/Nueva%20carpeta/index2.html
-
 ==Funcionamiento
-
-file:///C:/Users/mateo/Nueva%20carpeta/index.html
+<!DOCTYPE html>
+<html>
+<body>
+    <img src="imagenes/imagen1.png" alt="Descripción de la imagen" width="300">
+    <img src="imagenes/imagen2.png" alt="Descripción de la imagen" width="300">
+    <img src="imagenes/imagen3.png" alt="Descripción de la imagen" width="300">
+</body>
+</html>
